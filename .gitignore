@@ -13,10 +13,6 @@ venv/
 *.sublime-project
 *.sublime-workspace
 
-# Environment files
-.env
-.env.*
-
 # Logs
 *.log
 
@@ -41,8 +37,6 @@ htmlcov/
 .cache
 .pytest_cache/
 
-# Docker
-docker-compose.override.yml
 
 # Distribution / packaging
 build/
